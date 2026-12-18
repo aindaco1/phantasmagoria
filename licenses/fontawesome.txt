@@ -1,0 +1,6 @@
+Font Awesome Free 6.5.2 icons
+Copyright Fonticons, Inc. https://fontawesome.com
+Licensed under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+The share icons in assets/share-icons.svg use the paths from Dust Wave's
+inline icon set, repackaged as SVG symbols. The path shapes are unchanged.
