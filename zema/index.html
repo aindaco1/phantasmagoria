@@ -140,18 +140,33 @@
 
 </div>
 </footer>
+
 <dialog id="cart" aria-labelledby="cart-title" aria-describedby="cart-update">
-<span id="cart-update" class="sr" role="status"></span>
-<div class="split"><h2 id="cart-title">Your cart</h2><button type="button" data-dismiss aria-label="Close cart">✕</button></div>
-<div id="lines" data-empty="Your cart is empty."></div>
-<div class="split sum"><b>Subtotal</b><span id="subtotal"></span></div>
-<div id="estimate" hidden></div>
-<p class="quiet"><span data-nosnippet>Artist preview. Orders, payments and stock reservations are off.</span></p>
-<button type="button" data-dismiss class="cta" id="keep">Continue browsing</button>
-<a href="/phantasmagoria/shop/" class="under">See all editions</a>
+  <div class="split basket-title"><h2 id="cart-title">Your cart</h2><button type="button" data-dismiss aria-label="Close cart">✕</button></div>
+
+  <span id="cart-update" class="sr" role="status"></span>
+  <div class="basket-body">
+    <div id="lines" data-empty="Your cart is empty."></div>
+    <div class="basket-total">
+
+      <div class="split sum"><b>Subtotal</b><span id="subtotal"></span></div>
+      <div id="estimate" hidden></div>
+
+      <a href="/phantasmagoria/checkout/" class="cta" id="checkout">Preview checkout</a>
+      <p class="quiet" data-nosnippet>Artist preview. Orders, payments and stock reservations are off.</p>
+
+    </div>
+    <div class="basket-links">
+
+      <button type="button" data-dismiss id="keep">Continue browsing</button><a class="under" href="/phantasmagoria/shop/">See all editions</a>
+
+    </div>
+  </div>
+  <noscript><p>Enable JavaScript to view the cart on this device.</p></noscript>
 </dialog>
+
 <script type="application/json" id="catalog">[
-{"sku":"red-poster","label":"Red Razor poster","price":12.0,"variants":[{"id":"SQ7562687","sku":"SQ7562687","name":"11x17\"","price":12.0},{"id":"SQ9200823","sku":"SQ9200823","name":"24x36\"","price":24.0}]},{"sku":"SQ7878437","label":"Three Shorts • Blu-ray","price":25.0,"variants":null},{"sku":"red-tee","label":"Red Razor logo tee","price":20.0,"variants":[{"id":"SQ4244423","sku":"SQ4244423","name":"S","price":20.0},{"id":"SQ2632000","sku":"SQ2632000","name":"M","price":20.0},{"id":"SQ8637520","sku":"SQ8637520","name":"L","price":20.0},{"id":"SQ7748559","sku":"SQ7748559","name":"XL","price":20.0},{"id":"SQ6455911","sku":"SQ6455911","name":"XXL","price":20.0}]},{"sku":"phantasy-poster","label":"Phantasy poster","price":12.0,"variants":[{"id":"SQ6595374","sku":"SQ6595374","name":"11 x 17","price":12.0},{"id":"SQ1556824","sku":"SQ1556824","name":"24 x 36","price":24.0}]},{"sku":"ost","label":"What Is Sex? — OST","price":5.0,"variants":null},{"sku":"collage-tee","label":"Small Dweeb collage tee","price":20.0,"variants":[{"id":"SQ3494949","sku":"SQ3494949","name":"S","price":20.0},{"id":"SQ0126011","sku":"SQ0126011","name":"M","price":20.0},{"id":"SQ2934034","sku":"SQ2934034","name":"L","price":20.0},{"id":"SQ5309365","sku":"SQ5309365","name":"XL","price":20.0},{"id":"SQ7219550","sku":"SQ7219550","name":"XXL","price":20.0}]},{"sku":"eye-poster","label":"The Naked Eye poster","price":12.0,"variants":[{"id":"SQ1779373","sku":"SQ1779373","name":"11x17\"","price":12.0},{"id":"SQ4347800","sku":"SQ4347800","name":"24x36\"","price":24.0}]},{"sku":"SQ2037234","label":"Red Razor sticker","price":3.0,"variants":null},{"sku":"studio-sticker","label":"Studio logo sticker","price":3.0,"variants":[{"id":"SQ4563015","sku":"SQ4563015","name":"Red","price":3.0},{"id":"SQ7106743","sku":"SQ7106743","name":"Blue","price":3.0},{"id":"SQ7177070","sku":"SQ7177070","name":"Yellow","price":3.0},{"id":"SQ8356709","sku":"SQ8356709","name":"Green","price":3.0}]}]</script>
+{"sku":"red-poster","path":"/shop/p/red-razor-on-soft-skin-2026-24x27-poster/","image":"product7-0-224w.webp","digital":false,"preorder":false,"label":"Red Razor poster","price":12.0,"variants":[{"id":"SQ7562687","sku":"SQ7562687","name":"11x17\"","price":12.0},{"id":"SQ9200823","sku":"SQ9200823","name":"24x36\"","price":24.0}]},{"sku":"SQ7878437","path":"/shop/p/three-by-luca-silver-phantasy-2020-the-naked-eye-2021-what-is-sex-2024-blu-ray/","image":"product8-0-224w.webp","digital":false,"preorder":true,"label":"Three Shorts • Blu-ray","price":25.0,"variants":null},{"sku":"red-tee","path":"/shop/p/red-razor-on-soft-skin-logo-tee/","image":"product5-0-224w.webp","digital":false,"preorder":false,"label":"Red Razor logo tee","price":20.0,"variants":[{"id":"SQ4244423","sku":"SQ4244423","name":"S","price":20.0},{"id":"SQ2632000","sku":"SQ2632000","name":"M","price":20.0},{"id":"SQ8637520","sku":"SQ8637520","name":"L","price":20.0},{"id":"SQ7748559","sku":"SQ7748559","name":"XL","price":20.0},{"id":"SQ6455911","sku":"SQ6455911","name":"XXL","price":20.0}]},{"sku":"phantasy-poster","path":"/shop/p/phantasy-official-poster/","image":"product3-0-224w.webp","digital":false,"preorder":false,"label":"Phantasy poster","price":12.0,"variants":[{"id":"SQ6595374","sku":"SQ6595374","name":"11 x 17","price":12.0},{"id":"SQ1556824","sku":"SQ1556824","name":"24 x 36","price":24.0}]},{"sku":"ost","path":"/shop/p/music/digital/whatissexost/","image":"product2-0-224w.webp","digital":true,"preorder":false,"label":"What Is Sex? — OST","price":5.0,"variants":null},{"sku":"collage-tee","path":"/shop/p/what-is-sex-x-small-dweeb-collage-tee/","image":"product6-0-224w.webp","digital":false,"preorder":false,"label":"Small Dweeb collage tee","price":20.0,"variants":[{"id":"SQ3494949","sku":"SQ3494949","name":"S","price":20.0},{"id":"SQ0126011","sku":"SQ0126011","name":"M","price":20.0},{"id":"SQ2934034","sku":"SQ2934034","name":"L","price":20.0},{"id":"SQ5309365","sku":"SQ5309365","name":"XL","price":20.0},{"id":"SQ7219550","sku":"SQ7219550","name":"XXL","price":20.0}]},{"sku":"eye-poster","path":"/shop/p/the-naked-eye-2021-poster-24x44-poster/","image":"product4-0-224w.webp","digital":false,"preorder":false,"label":"The Naked Eye poster","price":12.0,"variants":[{"id":"SQ1779373","sku":"SQ1779373","name":"11x17\"","price":12.0},{"id":"SQ4347800","sku":"SQ4347800","name":"24x36\"","price":24.0}]},{"sku":"SQ2037234","path":"/shop/p/print/stickers/redrazor/","image":"product1-0-224w.webp","digital":false,"preorder":false,"label":"Red Razor sticker","price":3.0,"variants":null},{"sku":"studio-sticker","path":"/shop/p/print/stickers/phlogo/","image":"product0-0-224w.webp","digital":false,"preorder":false,"label":"Studio logo sticker","price":3.0,"variants":[{"id":"SQ4563015","sku":"SQ4563015","name":"Red","price":3.0},{"id":"SQ7106743","sku":"SQ7106743","name":"Blue","price":3.0},{"id":"SQ7177070","sku":"SQ7177070","name":"Yellow","price":3.0},{"id":"SQ8356709","sku":"SQ8356709","name":"Green","price":3.0}]}]</script>
 
 <dialog id="viewer" aria-labelledby="viewer-title">
 <div class="viewer-head"><h2 id="viewer-title"></h2><button autofocus data-dismiss aria-label="Close viewer">✕</button></div>
